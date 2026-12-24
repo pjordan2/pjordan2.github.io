@@ -576,6 +576,41 @@ body {
   box-shadow: 0 5px 15px rgba(135, 206, 235, 0.4);
 }
 
+.submit-btn:disabled {
+  opacity: 0.7;
+  cursor: wait;
+  transform: none;
+  box-shadow: none;
+}
+
+.form-status {
+  margin-top: 1rem;
+  color: #333;
+}
+
+.form-status:empty {
+  display: none;
+}
+
+.form-status.success,
+.form-status.error {
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  border: 1px solid;
+}
+
+.form-status.success {
+  background: #e8f5ec;
+  border-color: #2e7d4f;
+  color: #1e5a38;
+}
+
+.form-status.error {
+  background: #fdecea;
+  border-color: #b3372b;
+  color: #8a261c;
+}
+
 .contact-info {
   text-align: center;
 }
