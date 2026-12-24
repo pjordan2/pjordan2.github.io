@@ -25,15 +25,16 @@
 #   link_text: "View on GitHub"
 #   link_icon: "fab fa-github"        # Google Drive: "fab fa-google-drive"
 #
-# Optional, for the redesign. These do not show on the site yet:
-#   featured: true                    # one sports and one healthcare project
+# Optional:
+#   featured: true                    # also shows the project on the home page
 #   kind: "Interactive app"           # a short type label
-#   date: "May 2026"
-#   image: "images/my-chart.png"
+#   image: "images/my-chart.png"      # picture at the top of the card
 #   image_alt: "What the image shows"
 
 projects:
   - title: "Stroke Risk Predictions"
+    kind: "Machine learning"
+    image: "images/projects/stroke-risk.svg"
     track: healthcare  # CHECK
     featured: true  # CHECK
     description: "Comprehensive paper for my Introduction to Data Science course final project analyzing stroke risk factors using various machine learning models on a healthcare dataset."
@@ -43,6 +44,8 @@ projects:
     link_icon: "fab fa-google-drive"
 
   - title: "Interactive Data Visualization"
+    kind: "Interactive app"
+    image: "images/projects/premier-league.svg"
     track: sports  # CHECK: Premier League stats, plus UIUC student home data
     description: "An interactive web application built with R Shiny, designed for exploration and visualization of two distinct datasets: Premier League sports statistics and University of Illinois Urbana-Champaign (UIUC) student home data."
     tools: ["R", "Shiny", "ggplot2"]
@@ -51,6 +54,8 @@ projects:
     link_icon: "fab fa-github"
 
   - title: "Personal Portfolio Website"
+    kind: "Web development"
+    image: "images/projects/portfolio-site.svg"
     track: general  # CHECK
     description: "A responsive web application showcasing my skills, projects, and experiences. This portfolio highlights my current journey in data analysis."
     tools: ["HTML", "CSS", "JavaScript"]
@@ -59,6 +64,8 @@ projects:
     link_icon: "fab fa-github"
 
   - title: "Olympic Data Analysis and Visualization"
+    kind: "Data visualization"
+    image: "images/projects/olympics.svg"
     track: sports  # CHECK
     featured: true  # CHECK
     description: "A comprehensive exploration covering Olympic athletes and their performances from the 1896 Athens Games to the 2016 Rio Olympics."
@@ -70,7 +77,9 @@ projects:
 
 # ---------------- EXPERIENCE (newest first) ----------------
 # When a role ends, change "Present" to the month it ended.
-# description is optional. type (such as "Part-time") does not show on the site yet.
+# description is optional. Roles at the same organization share one card.
+# Current roles with a type (such as "Part-time") also show under
+# "Working" on the home page's Currently card.
 
 experience:
   - role: "Fan Services Representative"  # CHECK: is this also the title at Oak View Group?
@@ -126,11 +135,13 @@ experience:
 
 
 # ---------------- CURRENTLY ----------------
-# Short "what I'm up to" lines for the redesigned home page.
-# Nothing here shows on the site yet. An entry can also have a link:
+# Short "what I'm up to" lines on the home page. The "Working" lines come
+# from the experience list above. An entry can also have a link:
 #     link: "https://..."
 
 currently:
+  - label: "Studying"
+    text: "Master's in Biostatistics, University of Illinois Chicago"
   - label: "Learning"
     text: "SAS, and re-learning R"
 

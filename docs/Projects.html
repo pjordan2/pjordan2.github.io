@@ -1,29 +1,14 @@
 ---
 layout: default
+title: Projects
+description: Sports data and healthcare analytics projects by Porscha Henderson.
 ---
-        <section id="projects" class="section active">
-            <h2 class="section-title">My Projects</h2>
-            <div class="projects-grid">
-                {%- for project in site.data.portfolio.projects %}
-                <div class="project-card" data-track="{{ project.track }}">
-                    <div class="project-card-header">
-                        <h3>{{ project.title | escape }}</h3>
-                    </div>
-                    <div class="project-card-body">
-                        <p class="project-description">{{ project.description | escape }}</p>
-                        <div class="tech-stack">
-                            {%- for tool in project.tools %}
-                            <span class="tech-tag">{{ tool | escape }}</span>
-                            {%- endfor %}
-                        </div>
-                        {%- if project.link %}
-                        <a href="{{ project.link | escape }}" class="project-link" target="_blank">
-                            <i class="{{ project.link_icon | default: 'fas fa-link' }}"></i>
-                            {{ project.link_text | default: 'View project' | escape }}
-                        </a>
-                        {%- endif %}
-                    </div>
-                </div>
-                {%- endfor %}
-            </div>
-        </section>
+  <section class="top">
+    <h1>Projects</h1>
+    <p class="lead">Grouped by the two fields I care about most, plus the site you’re on.</p>
+    <p class="jump"><a href="#sports-projects">Sports Data &amp; Technology</a><a href="#healthcare-projects">Healthcare Analytics</a><a href="#other-projects">Also built</a></p>
+  </section>
+  {% include project-group.html track="sports" id="sports-projects" heading="Sports Data &amp; Technology" text="Athletes, matches and the numbers behind them." %}
+  {% include project-group.html track="healthcare" id="healthcare-projects" heading="Healthcare Analytics" text="Using data to understand risk and improve care." %}
+  {% include project-group.html track="both" id="both-projects" heading="Sports and healthcare" text="Work that brings the two fields together." %}
+  {% include project-group.html track="general" id="other-projects" heading="Also built" text="Web work outside the two fields." %}

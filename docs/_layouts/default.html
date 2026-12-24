@@ -1,22 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Porscha Henderson - Portfolio</title>
-    <link rel="stylesheet" href="assets/css/Style.css" />
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <title>{% if page.title %}{{ page.title }} | {% endif %}Porscha Henderson</title>
+    <meta name="description" content="{{ page.description | default: site.description | escape }}">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+    <link rel="stylesheet" href="assets/css/Style.css">
     <link rel="apple-touch-icon" sizes="180x180" href="assets/pngs/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/pngs/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="assets/pngs/favicon-16x16.png">
     <link rel="manifest" href="site.webmanifest">
-    <script src="assets/js/Script.js"></script>
 </head>
 <body>
     {% include menu.html %}
-
-    <!-- Main Content -->
-    <main class="main-content">
-{{ content }}    </main>
+    <main>
+{{ content }}
+    </main>
+    {% include footer.html %}
 </body>
 </html>

@@ -1,130 +1,87 @@
 ---
 layout: default
 ---
-        <section id="home" class="section active">
-            <div class="hero">
-                <div class="profile-img">
-                    <img src="images/headshot.jpeg" 
-                    alt="Porscha Henderson smiling warmly while facing the camera in a bright indoor setting with a neutral background, expressing a friendly and approachable mood" />
-                </div>
-                <h1>Porscha Henderson</h1>
-                <p>Data Analyst passionate about bringing insights to sports and healthcare. Currently pursuing Master's in Biostatistics with a Health Data Science Concentration.
-                    B.S. in Information Sciences with minors in Data Science, Interdisciplinary Health Technology, & Recreation, Sport, and Tourism.
-                </p>
-                
-                <div class="social-links">
-                    <a href="https://www.linkedin.com/in/porschahend/" target="_blank" title="LinkedIn">
-                        <i class="fab fa-linkedin-in"></i>
-                    </a>
-                    <a href="https://github.com/pjordan2" target="_blank" title="GitHub">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="https://x.com/ProjectPorscha" target="_blank" title="Twitter">
-                        <i class="fab fa-twitter"></i>
-                    </a>
-                    <a href="mailto:porscha.h292@gmail.com" title="Email">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-                    <a href="https://drive.google.com/file/d/1yw2LJcDky9Kfo_nVKvuJX_mbpE12vvRr/view?usp=sharing" target="_blank" onclick="downloadResume()" title="Download Resume">
-                        <i class="fas fa-download"></i>
-                    </a>
-                </div>
-            </div>
+  <section class="hero">
+    <img src="images/headshot.jpeg" width="1000" height="1282" alt="Porscha Henderson smiling, in front of an ornate arched ceiling">
+    <div class="hero-text">
+      <h1>Hi, I’m Porscha Henderson.</h1>
+      <p class="lead">I’m a data analyst working in sports and healthcare, and a first-year Master’s student in Biostatistics at the University of Illinois Chicago, with a concentration in Health Data Science.</p>
+      <p class="actions"><a class="btn" href="Projects.html">See my projects</a><a class="btn quiet" href="https://drive.google.com/file/d/1yw2LJcDky9Kfo_nVKvuJX_mbpE12vvRr/view?usp=sharing">View résumé</a></p>
+      <p class="links"><a href="https://www.linkedin.com/in/porschahend/">LinkedIn</a><a href="https://github.com/pjordan2">GitHub</a><a href="https://x.com/ProjectPorscha">X</a></p>
+    </div>
+  </section>
 
+  <section class="paths">
+    <h2>My two focus areas</h2>
+    <div class="grid two">
+      <a class="card path sports-path" href="Projects.html#sports-projects">
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMaxYMid meet" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3"><path d="M400 20H250a130 130 0 0 0 0 260h150M400 95h-90v110h90M310 95a55 55 0 0 0 0 110"/><path d="M30 262C90 60 210 20 352 142" stroke-dasharray="3 12" stroke-linecap="round" stroke-width="5"/><g transform="translate(122 98)"><circle r="31" fill="#fff" stroke="#1a1410"/><path stroke="#1a1410" d="M-31 0h62M0-31v62M-21-23q18 23 0 46M21-23q-18 23 0 46"/></g></svg>
+        <div class="body"><h3>Sports Data &amp; Technology</h3><p>I started as a fan. Now I use data to look at how decisions shape the game.</p><span>See sports projects</span></div>
+      </a>
+      <a class="card path health-path" href="Projects.html#healthcare-projects">
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMaxYMid meet" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3"><path d="M270 262C120 168 128 58 204 50c36-4 58 20 66 44 8-24 30-48 66-44 76 8 84 118-66 212Z"/><path d="M0 160h168l22-46 34 92 32-132 30 112 18-26h96" stroke="#87ceeb" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></svg>
+        <div class="body"><h3>Healthcare Analytics</h3><p>I want data to help close health disparities and improve chronic disease care.</p><span>See healthcare projects</span></div>
+      </a>
+    </div>
+  </section>
 
-            <div class="experience-section">
-                <h2>Professional Experience</h2>
-                <div class="timeline">
-                    {%- for job in site.data.portfolio.experience %}
-                    <div class="timeline-item {% cycle 'left', 'right' %}" data-track="{{ job.track }}">
-                        <div class="content">
-                            <h3>{{ job.role | escape }}</h3>
-                            <div class="company">{{ job.organization | escape }}</div>
-                            <div class="timeline-date">{% if job.start %}{{ job.start }} - {% endif %}{{ job.end }}</div>
-                            {%- if job.description %}
-                            <div class="description">{{ job.description | escape }}</div>
-                            {%- endif %}
-                        </div>
-                    </div>
-                    {%- endfor %}
-                </div>
-            </div>
+  {%- assign projects = site.data.portfolio.projects | where: "featured", true %}
+  {%- assign sports = projects | where: "track", "sports" %}
+  {%- assign healthcare = projects | where: "track", "healthcare" %}
+  {%- assign featured = sports | concat: healthcare %}
+  <section class="now">
+    <article class="card currently">
+      <h2>Currently</h2>
+      <dl>
+        {%- for item in site.data.portfolio.currently %}
+        <dt>{{ item.label | escape }}</dt>
+        <dd>{% if item.link %}<a href="{{ item.link | escape }}">{{ item.text | escape }}</a>{% else %}{{ item.text | escape }}{% endif %}</dd>
+        {%- endfor %}
+        <dt>Working</dt>
+        {%- for job in site.data.portfolio.experience %}
+        {%- if job.end == "Present" and job.type %}
+        <dd>{{ job.role | escape }}, {{ job.organization | escape }}</dd>
+        {%- endif %}
+        {%- endfor %}
+      </dl>
+      <a class="more" href="About.html">More about me</a>
+    </article>
+    <div class="featured">
+      <h2>Featured projects</h2>
+      <div class="grid two">
+        {%- for item in featured %}
+        {% include project-card.html project=item %}
+        {%- endfor %}
+      </div>
+    </div>
+  </section>
 
-            <div class="skills-section">
-                <h2>Technical Skills</h2>
-                
-                <div class="skills-category">
-                    <h3>Programming Languages</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fab fa-python"></i>
-                            <span>Python</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-database"></i>
-                            <span>SQL</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-r-project"></i>
-                            <span>R</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-js"></i>
-                            <span>JavaScript</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-html5"></i>
-                            <span>HTML</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-css3-alt"></i>
-                            <span>CSS</span>
-                        </div>
-                    </div>
-                </div>
+  <section>
+    <h2>Experience</h2>
+    <div class="jobs">
+      {%- assign groups = site.data.portfolio.experience | group_by: "organization" %}
+      {%- for group in groups %}
+      <article class="card">
+        <p class="org">{{ group.name | escape }}</p>
+        {%- for job in group.items %}
+        <div class="role">
+          <h3>{{ job.role | escape }}</h3>
+          <p class="date">{% if job.start %}{{ job.start }} – {% endif %}{{ job.end }}{% if job.type %}, {{ job.type | downcase }}{% endif %}</p>
+          {%- if job.description %}
+          <p>{{ job.description | escape }}</p>
+          {%- endif %}
+        </div>
+        {%- endfor %}
+      </article>
+      {%- endfor %}
+    </div>
+  </section>
 
-                <div class="skills-category">
-                    <h3>Frameworks & Libraries</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fab fa-react"></i>
-                            <span>React</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-chart-line"></i>
-                            <span>NumPy</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-table"></i>
-                            <span>Pandas</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-brain"></i>
-                            <span>Scikit-Learn</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skills-category">
-                    <h3>Tools & Technologies</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fab fa-git-alt"></i>
-                            <span>Git</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-github"></i>
-                            <span>GitHub</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fa-solid fa-file-excel"></i>
-                            <span>Excel</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fa-brands fa-wordpress"></i>
-                            <span>WordPress</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <section class="skills">
+    <h2>What I work with</h2>
+    <dl>
+      <div><dt>Languages</dt><dd>Python, SQL, R, JavaScript, HTML, CSS</dd></div>
+      <div><dt>Libraries</dt><dd>Pandas, NumPy, Scikit-learn, React</dd></div>
+      <div><dt>Tools</dt><dd>Git, GitHub, Excel, WordPress</dd></div>
+    </dl>
+  </section>

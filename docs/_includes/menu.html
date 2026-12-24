@@ -1,14 +1,8 @@
-<!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="logo">Porscha Henderson</div>
-            <ul class="nav-links">
-                {%- for item in site.data.portfolio.menu %}
-                <li><a href="{{ item.url }}"{% if item.url == page.name %} class="active" aria-current="page"{% endif %}>{{ item.label }}</a></li>
-                {%- endfor %}
-            </ul>
-            <button class="mobile-menu" onclick="toggleMobileMenu()">
-                <i class="fas fa-bars"></i>
-            </button>
-        </div>
-    </nav>
+<header>
+        <a class="name" href="index.html">Porscha Henderson</a>
+        <nav aria-label="Main">
+            {%- for item in site.data.portfolio.menu %}
+            <a href="{{ item.url }}"{% if item.url == page.name %} aria-current="page"{% endif %}>{{ item.label }}</a>
+            {%- endfor %}
+        </nav>
+    </header>

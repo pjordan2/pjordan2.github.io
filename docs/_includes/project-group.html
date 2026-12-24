@@ -1,0 +1,14 @@
+{%- assign list = site.data.portfolio.projects | where: "track", include.track -%}
+{%- if list.size > 0 %}
+<section class="group" id="{{ include.id }}">
+    <div class="intro {{ include.track }}">
+        <h2>{{ include.heading }}</h2>
+        <p>{{ include.text }}</p>
+    </div>
+    <div class="grid{% if list.size > 1 %} two{% endif %}">
+        {%- for item in list %}
+        {% include project-card.html project=item %}
+        {%- endfor %}
+    </div>
+</section>
+{%- endif %}

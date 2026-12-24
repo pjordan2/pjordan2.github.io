@@ -1,0 +1,25 @@
+{%- assign project = include.project -%}
+<article class="card project {{ project.track }}">
+    {%- if project.image %}
+    <div class="art"><img src="{{ project.image }}" alt="{{ project.image_alt | escape }}"></div>
+    {%- endif %}
+    <div class="body">
+        <p class="kind">
+            {%- case project.track -%}
+            {%- when "sports" %}<b>Sports</b>
+            {%- when "healthcare" %}<b>Healthcare</b>
+            {%- when "both" %}<b>Sports and healthcare</b>
+            {%- endcase %} {{ project.kind | escape -}}
+        </p>
+        <h3>{{ project.title | escape }}</h3>
+        <p>{{ project.description | escape }}</p>
+        <ul aria-label="Tools">
+            {%- for tool in project.tools %}
+            <li>{{ tool | escape }}</li>
+            {%- endfor %}
+        </ul>
+        {%- if project.link %}
+        <a class="more" href="{{ project.link | escape }}">{{ project.link_text | default: "View project" | escape }}</a>
+        {%- endif %}
+    </div>
+</article>
