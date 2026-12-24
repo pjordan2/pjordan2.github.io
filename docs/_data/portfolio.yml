@@ -1,0 +1,119 @@
+# ============================================================
+#  Everything on the site that changes often lives in this file.
+#  Edit it, commit, and GitHub Pages republishes the site.
+#
+#  track must be one of:
+#    sports      sports data & technology
+#    healthcare  healthcare analytics
+#    both        belongs to both
+#    general     neither one in particular
+#
+#  Tips: keep the spacing the same as the entries around yours,
+#  and keep the quotes around text.
+#  "CHECK" marks a guess that needs a yes from Porscha.
+# ============================================================
+
+
+# ---------------- PROJECTS (shown in this order) ----------------
+# Copy this block, remove the "# " from each line, and fill it in:
+#
+# - title: "Project name"
+#   track: sports
+#   description: "One or two sentences on the question and what you found."
+#   tools: ["Python", "Pandas"]
+#   link: "https://github.com/pjordan2/..."
+#   link_text: "View on GitHub"
+#   link_icon: "fab fa-github"        # Google Drive: "fab fa-google-drive"
+#
+# Optional, for the redesign. These do not show on the site yet:
+#   featured: true                    # one sports and one healthcare project
+#   kind: "Interactive app"           # a short type label
+#   date: "May 2026"
+#   image: "images/my-chart.png"
+#   image_alt: "What the image shows"
+
+projects:
+  - title: "Stroke Risk Predictions"
+    track: healthcare  # CHECK
+    featured: true  # CHECK
+    description: "Comprehensive paper for my Introduction to Data Science course final project analyzing stroke risk factors using various machine learning models on a healthcare dataset."
+    tools: ["Machine Learning", "Python", "Pandas", "SHAP", "Numpy", "Scikit-learn", "Matplotlib", "Seaborn"]
+    link: "https://drive.google.com/file/d/1u9WuuAbHf_EGs4DJQW7UngceZUC6iKID/view?usp=sharing"
+    link_text: "View in Google Drive"
+    link_icon: "fab fa-google-drive"
+
+  - title: "Interactive Data Visualization"
+    track: sports  # CHECK: Premier League stats, plus UIUC student home data
+    description: "An interactive web application built with R Shiny, designed for exploration and visualization of two distinct datasets: Premier League sports statistics and University of Illinois Urbana-Champaign (UIUC) student home data."
+    tools: ["R", "Shiny", "ggplot2"]
+    link: "https://github.com/pjordan2/stats-final-project"
+    link_text: "View on GitHub"
+    link_icon: "fab fa-github"
+
+  - title: "Personal Portfolio Website"
+    track: general  # CHECK
+    description: "A responsive web application showcasing my skills, projects, and experiences. This portfolio highlights my current journey in data analysis."
+    tools: ["HTML", "CSS", "JavaScript"]
+    link: "https://github.com/pjordan2/pjordan2.github.io"
+    link_text: "View on GitHub"
+    link_icon: "fab fa-github"
+
+  - title: "Olympic Data Analysis and Visualization"
+    track: sports  # CHECK
+    featured: true  # CHECK
+    description: "A comprehensive exploration covering Olympic athletes and their performances from the 1896 Athens Games to the 2016 Rio Olympics."
+    tools: ["Python", "Vega-Altair", "Pandas"]
+    link: "https://github.com/pjordan2/IS-445-Final-Project/blob/main/Porscha%20Henderson_IS%20445%20Final%20Project.ipynb"
+    link_text: "View on GitHub"
+    link_icon: "fab fa-github"
+
+
+# ---------------- EXPERIENCE (newest first) ----------------
+# When a role ends, change "Present" to the month it ended.
+
+experience:
+  - role: "Healthcare/Public Health Intern"
+    organization: "National Association of Health Services Executives/Health Career Connection"
+    start: "June 2026"
+    end: "Present"
+    track: healthcare  # CHECK
+    description: "Supporting healthcare and public health initiatives through analytics, professional development, and mission-aligned work focused on advancing diversity and leadership in health services."
+
+  - role: "Data Analyst"
+    organization: "Pope Coaching & Consulting"
+    start: "June 2026"
+    end: "Present"
+    track: general  # CHECK
+    description: "Supporting nonprofit workflows, client onboarding, database organization, and fundraising and donor reporting."
+
+  - role: "Communications Intern"
+    organization: "Delta Phi Omega Sorority, Inc."
+    start: "April 2025"
+    end: "Present"
+    track: general  # CHECK
+    description: "Maintained National organization website, supported communications and chapters in bettering individual sites, and organized digital materials."
+
+
+# ---------------- CURRENTLY ----------------
+# Short "what I'm up to" lines for the redesigned home page.
+# Nothing here shows on the site yet. Replace [] with entries like:
+#
+# currently:
+#   - label: "Studying"
+#     text: "Biostatistics at UIC"
+#     link: "https://..."             # optional
+
+currently: []
+
+
+# ---------------- MENU (shown on every page) ----------------
+
+menu:
+  - label: "Home"
+    url: "index.html"
+  - label: "Projects"
+    url: "Projects.html"
+  - label: "About Me"
+    url: "About.html"
+  - label: "Contact"
+    url: "Contact.html"

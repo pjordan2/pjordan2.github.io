@@ -1,129 +1,29 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Porscha Henderson - Portfolio</title>
-    <link rel="stylesheet" href="assets/css/Style.css" />
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/pngs/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/pngs/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/pngs/favicon-16x16.png">
-    <link rel="manifest" href="site.webmanifest">
-    <script src="assets/js/Script.js"></script>
-</head>
-
-<body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="logo">Porscha Henderson</div>
-            <ul class="nav-links">
-                <li><a href="index.html" onclick="showSection('home')">Home</a></li>
-                <li><a href="#" onclick="showSection('projects')" class="active">Projects</a></li>
-                <li><a href="About.html" onclick="showSection('about')">About Me</a></li>
-                <li><a href="Contact.html" onclick="showSection('contact')">Contact</a></li>
-            </ul>
-            <button class="mobile-menu" onclick="toggleMobileMenu()">
-                <i class="fas fa-bars"></i>
-            </button>
-        </div>
-    </nav>
-
-    <!-- Main Content -->
-    <main class="main-content">
+---
+layout: default
+---
         <section id="projects" class="section active">
             <h2 class="section-title">My Projects</h2>
             <div class="projects-grid">
-                <div class="project-card">
-                        <div class="project-card-header">
-                            <h3>Stroke Risk Predictions</h3>
-                        </div>
-                        <div class="project-card-body">
-                            <p class="project-description">
-                                Comprehensive paper for my Introduction to Data Science course final project analyzing stroke risk factors using various machine learning models on a 
-                                healthcare dataset.
-                            </p>
-                            <div class="tech-stack">
-                                <span class="tech-tag">Machine Learning</span>
-                                <span class="tech-tag">Python</span>
-                                <span class="tech-tag">Pandas</span>
-                                <span class="tech-tag">SHAP</span>
-                                <span class="tech-tag">Numpy</span>
-                                <span class="tech-tag">Scikit-learn</span>
-                                <span class="tech-tag">Matplotlib</span>
-                                <span class="tech-tag">Seaborn</span>
-                            </div>
-                            <a href="https://drive.google.com/file/d/1u9WuuAbHf_EGs4DJQW7UngceZUC6iKID/view?usp=sharing" class="project-link" target="_blank">
-                                <i class="fab fa-google-drive"></i>
-                                View in Google Drive
-                            </a>
-                        </div>
+                {%- for project in site.data.portfolio.projects %}
+                <div class="project-card" data-track="{{ project.track }}">
+                    <div class="project-card-header">
+                        <h3>{{ project.title | escape }}</h3>
                     </div>
-
-
-                <div class="project-card">
-                        <div class="project-card-header">
-                            <h3>Interactive Data Visualization</h3>
+                    <div class="project-card-body">
+                        <p class="project-description">{{ project.description | escape }}</p>
+                        <div class="tech-stack">
+                            {%- for tool in project.tools %}
+                            <span class="tech-tag">{{ tool | escape }}</span>
+                            {%- endfor %}
                         </div>
-                        <div class="project-card-body">
-                            <p class="project-description">
-                                An interactive web application built with R Shiny, designed for exploration and visualization of two distinct datasets: Premier League sports statistics and 
-                                University of Illinois Urbana-Champaign (UIUC) student home data.
-                            </p>
-                            <div class="tech-stack">
-                                <span class="tech-tag">R</span>
-                                <span class="tech-tag">Shiny</span>
-                                <span class="tech-tag">ggplot2</span>
-                            </div>
-                            <a href="https://github.com/pjordan2/stats-final-project" class="project-link" target="_blank">
-                                <i class="fab fa-github"></i>
-                                View on GitHub
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-card-header">
-                            <h3>Personal Portfolio Website</h3>
-                        </div>
-                        <div class="project-card-body">
-                            <p class="project-description">
-                                A responsive web application showcasing my skills, projects, and experiences. This portfolio highlights my current journey in data analysis.
-                            </p>
-                            <div class="tech-stack">
-                                <span class="tech-tag">HTML</span>
-                                <span class="tech-tag">CSS</span>
-                                <span class="tech-tag">JavaScript</span>
-                            </div>
-                            <a href="https://github.com/pjordan2/pjordan2.github.io" class="project-link" target="_blank">
-                                <i class="fab fa-github"></i>
-                                View on GitHub
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-card-header">
-                            <h3>Olympic Data Analysis and Visualization</h3>
-                        </div>
-                        <div class="project-card-body">
-                            <p class="project-description">
-                                A comprehensive exploration covering Olympic athletes and their performances from the 1896 Athens Games to the 2016 Rio Olympics.
-                            </p>
-                            <div class="tech-stack">
-                                <span class="tech-tag">Python</span>
-                                <span class="tech-tag">Vega-Altair</span>
-                                <span class="tech-tag">Pandas</span>
-                            </div>
-                            <a href="https://github.com/pjordan2/IS-445-Final-Project/blob/main/Porscha%20Henderson_IS%20445%20Final%20Project.ipynb" class="project-link" target="_blank">
-                                <i class="fab fa-github"></i>
-                                View on GitHub
-                            </a>
-                        </div>
+                        {%- if project.link %}
+                        <a href="{{ project.link | escape }}" class="project-link" target="_blank">
+                            <i class="{{ project.link_icon | default: 'fas fa-link' }}"></i>
+                            {{ project.link_text | default: 'View project' | escape }}
+                        </a>
+                        {%- endif %}
                     </div>
                 </div>
-            </section>
-        </main>
-    </body>
-</html>
+                {%- endfor %}
+            </div>
+        </section>

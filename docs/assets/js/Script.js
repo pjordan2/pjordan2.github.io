@@ -1,25 +1,3 @@
-// Navigation functionality
-function showSection(sectionName) {
-    // Hide all sections
-    const sections = document.querySelectorAll('.section');
-    sections.forEach(section => {
-        section.classList.remove('active');
-    });
-
-    // Show selected section
-    document.getElementById(sectionName).classList.add('active');
-
-    // Update active nav link
-    const navLinks = document.querySelectorAll('.nav-links a');
-    navLinks.forEach(link => {
-        link.classList.remove('active');
-    });
-    event.target.classList.add('active');
-
-    // Close mobile menu if open
-    document.querySelector('.nav-links').classList.remove('active');
-}
-
 // Mobile menu toggle
 function toggleMobileMenu() {
     const navLinks = document.querySelector('.nav-links');
