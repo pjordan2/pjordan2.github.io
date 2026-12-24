@@ -70,40 +70,56 @@ projects:
 
 # ---------------- EXPERIENCE (newest first) ----------------
 # When a role ends, change "Present" to the month it ended.
+# description is optional. type (such as "Part-time") does not show on the site yet.
 
 experience:
-  - role: "Healthcare/Public Health Intern"
-    organization: "National Association of Health Services Executives/Health Career Connection"
-    start: "June 2026"
+  - role: "Fan Services Representative"  # CHECK: is this also the title at Oak View Group?
+    organization: "Oak View Group (Northwestern Basketball & Football)"  # CHECK wording
+    start: "November 2026"
     end: "Present"
-    track: healthcare  # CHECK
-    description: "Supporting healthcare and public health initiatives through analytics, professional development, and mission-aligned work focused on advancing diversity and leadership in health services."
+    type: "Part-time"
+    track: sports  # CHECK
+    # description: needed from Porscha
+
+  - role: "Fan Services Representative"
+    organization: "Northwestern Athletics"
+    start: "August 2026"
+    end: "Present"
+    type: "Part-time"
+    track: sports  # CHECK
+    # description: needed from Porscha
 
   - role: "Data Analyst"
     organization: "Pope Coaching & Consulting"
     start: "June 2026"
     end: "Present"
+    type: "Part-time"
     track: general  # CHECK
     description: "Supporting nonprofit workflows, client onboarding, database organization, and fundraising and donor reporting."
+
+  - role: "Healthcare/Public Health Intern"
+    organization: "National Association of Health Services Executives/Health Career Connection"
+    start: "June 2026"
+    end: "August 2026"
+    track: healthcare  # CHECK
+    description: "Supporting healthcare and public health initiatives through analytics, professional development, and mission-aligned work focused on advancing diversity and leadership in health services."
 
   - role: "Communications Intern"
     organization: "Delta Phi Omega Sorority, Inc."
     start: "April 2025"
-    end: "Present"
+    end: "Present"  # CHECK: still current?
     track: general  # CHECK
     description: "Maintained National organization website, supported communications and chapters in bettering individual sites, and organized digital materials."
 
 
 # ---------------- CURRENTLY ----------------
 # Short "what I'm up to" lines for the redesigned home page.
-# Nothing here shows on the site yet. Replace [] with entries like:
-#
-# currently:
-#   - label: "Studying"
-#     text: "Biostatistics at UIC"
-#     link: "https://..."             # optional
+# Nothing here shows on the site yet. An entry can also have a link:
+#     link: "https://..."
 
-currently: []
+currently:
+  - label: "Learning"
+    text: "SAS, and re-learning R"
 
 
 # ---------------- MENU (shown on every page) ----------------
