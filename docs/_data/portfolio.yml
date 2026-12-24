@@ -97,6 +97,13 @@ experience:
     track: general  # CHECK
     description: "Supporting nonprofit workflows, client onboarding, database organization, and fundraising and donor reporting."
 
+  - role: "Director of Learning and Development"
+    organization: "Delta Phi Omega Sorority, Inc."
+    start: "August 2026"
+    end: "November 2026"
+    track: general  # CHECK
+    description: "Oversaw all of the organization's courses and its Canvas site."
+
   - role: "Healthcare/Public Health Intern"
     organization: "National Association of Health Services Executives/Health Career Connection"
     start: "June 2026"
@@ -107,7 +114,7 @@ experience:
   - role: "Communications Intern"
     organization: "Delta Phi Omega Sorority, Inc."
     start: "April 2025"
-    end: "Present"  # CHECK: still current?
+    end: "May 2026"
     track: general  # CHECK
     description: "Maintained National organization website, supported communications and chapters in bettering individual sites, and organized digital materials."
 
