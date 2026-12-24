@@ -97,6 +97,12 @@ experience:
     track: general  # CHECK
     description: "Supporting nonprofit workflows, client onboarding, database organization, and fundraising and donor reporting."
 
+  - role: "Chief Administrative Officer"  # title only, by choice
+    organization: "Delta Phi Omega Sorority, Inc."
+    # start: needed from Porscha
+    end: "Present"
+    track: general  # CHECK
+
   - role: "Director of Learning and Development"
     organization: "Delta Phi Omega Sorority, Inc."
     start: "August 2026"

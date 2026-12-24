@@ -40,7 +40,7 @@ layout: default
                         <div class="content">
                             <h3>{{ job.role | escape }}</h3>
                             <div class="company">{{ job.organization | escape }}</div>
-                            <div class="timeline-date">{{ job.start }} - {{ job.end }}</div>
+                            <div class="timeline-date">{% if job.start %}{{ job.start }} - {% endif %}{{ job.end }}</div>
                             {%- if job.description %}
                             <div class="description">{{ job.description | escape }}</div>
                             {%- endif %}
