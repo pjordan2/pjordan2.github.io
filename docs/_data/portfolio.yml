@@ -35,6 +35,7 @@
 #   status: "In Development"          # small badge; delete the line when it's finished
 #   features: ["First feature", "Second feature"]
 #   progress: "What you're working on now."
+#   note: "A small aside, such as something you learned."
 #   demo: "https://..."               # link to the live app or a demo video
 #   coming_soon: "Demo coming soon."  # shows only until link or demo is filled in
 #   screenshots:                      # small pictures that open full size
@@ -114,6 +115,9 @@ projects:
     track: sports  # CHECK
     description: "I compared three models that estimate the chance of converting on fourth down. Runs worked 68% of the time and passes 44%, but the models’ estimates were off by 11 to 14 points on average, so I wouldn’t hand them to a coach yet."
     tools: ["Python", "Scikit-learn", "Pandas", "nflreadpy"]
+    note: "What I learned: this was my first machine learning course, and in the report I read the Brier score backwards. Lower is better, so logistic regression scored best, not worst."
+    link: "files/fourth-down-report.html"
+    link_text: "Read the report"
 
   - title: "Study Methods"
     kind: "Android app"
@@ -126,14 +130,14 @@ projects:
     kind: "AI web app"
     image: "images/projects/movie-app.svg"
     track: software
-    description: "A group project for finding the movie you half remember. Describe a scene, a mood or a quote, and it ranks the closest matches by combining keyword search with AI that compares meaning. I worked on the AI search."  # CHECK the last sentence
+    description: "A group project for finding the movie you half remember. Describe a scene, a mood or a quote, and it ranks the closest matches by combining keyword search with AI that compares meaning. I worked on the AI search, the recommendations and getting it ready to deploy."
     tools: ["Python", "Django", "Gemini", "Sentence Transformers", "PostgreSQL", "TMDB API"]
     link: "https://github.com/chanjalen/INFO490-Final"
     link_text: "View on GitHub"
     link_icon: "fab fa-github"
 
-  # To finish this entry later: fill in demo and link, add screenshots, and
-  # delete status, progress and coming_soon.
+  # When it's finished: delete status, and add link, demo or screenshots
+  # (see the top of this file).
   - title: "Winter Arc — Personal Productivity & Accountability App"
     kind: "Full-Stack Application"
     dates: "November 2026 – Present"
@@ -141,17 +145,7 @@ projects:
     image: "images/projects/winter-arc.svg"
     track: software
     description: "A mobile-first progressive web application designed to help users build consistent habits, manage daily responsibilities, and stay accountable to personal goals. The application combines task management, recurring routines, goal tracking, weekly planning, and Google Calendar integration into a centralized productivity platform."
-    features:
-      - "Task management with recurring scheduling"
-      - "Customizable daily routines and weekly planning"
-      - "Personal goal tracking with configurable commitment targets"
-      - "Accountability and reward system"
-      - "User authentication and persistent data storage through Supabase"
-      - "Google Calendar integration"
-      - "Mobile-first design with home screen installation on iOS"
-    progress: "The application is currently undergoing active development and testing, with continued work on push notifications, analytics, mobile stability, and overall user experience."
     tools: ["React", "TypeScript", "Supabase", "PostgreSQL", "Google Calendar API", "HTML", "CSS", "Progressive Web Apps (PWA)"]
-    coming_soon: "A project demonstration will be available upon completion."
 
 
 # ---------------- EXPERIENCE (newest first) ----------------

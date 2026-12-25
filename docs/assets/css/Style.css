@@ -278,6 +278,10 @@ section > h2 {
   font-size: 14px;
   font-weight: 700;
 }
+.note {
+  font-size: 15px;
+  color: var(--soft);
+}
 .more a + a {
   margin-left: 22px;
 }

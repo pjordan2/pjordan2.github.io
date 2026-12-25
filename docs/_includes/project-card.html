@@ -40,6 +40,9 @@
             <li>{{ tool | escape }}</li>
             {%- endfor %}
         </ul>
+        {%- if project.note %}
+        <p class="note">{{ project.note | escape }}</p>
+        {%- endif %}
         {%- if project.link or project.demo %}
         <p class="more">
             {%- if project.demo %}<a href="{{ project.demo | escape }}">See the demo</a>{% endif %}
