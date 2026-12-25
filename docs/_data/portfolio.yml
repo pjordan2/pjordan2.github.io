@@ -61,6 +61,8 @@ projects:
     track: healthcare  # CHECK
     description: "I trained a model to predict which diabetes patients would be back in the hospital within 30 days, then audited it for bias. It caught 58% of early readmissions for both African American and Caucasian patients, but results were uneven across smaller groups."
     tools: ["Python", "Scikit-learn", "SHAP", "Pandas", "Seaborn"]
+    link: "files/readmission-fairness-report.pdf"
+    link_text: "Read the report (PDF)"
 
   - title: "Sorting mental health posts with language models"
     kind: "Natural language processing"
@@ -69,6 +71,8 @@ projects:
     track: healthcare  # CHECK
     description: "I compared ways to sort social media posts into anxiety, depression, suicidal or normal. A model already trained on mental health text did best, at 85% accuracy, and adjusting its cutoff raised the share of suicidal posts it caught from 83% to 88%."
     tools: ["Python", "Hugging Face Transformers", "Scikit-learn", "MentalRoBERTa", "DistilBERT"]
+    link: "files/mental-health-text-report.pdf"
+    link_text: "Read the report (PDF)"
 
   - title: "Premier League and Illinois student explorer"
     kind: "Interactive app"
