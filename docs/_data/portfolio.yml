@@ -32,43 +32,43 @@
 #   image_alt: "What the image shows"
 
 projects:
-  - title: "Stroke Risk Predictions"
+  - title: "Predicting stroke risk"
     kind: "Machine learning"
     image: "images/projects/stroke-risk.svg"
     track: healthcare  # CHECK
     featured: true  # CHECK
-    description: "Comprehensive paper for my Introduction to Data Science course final project analyzing stroke risk factors using various machine learning models on a healthcare dataset."
+    description: "One of our models was 95% accurate and still missed every stroke. The other was less accurate but caught 80% of them, with many false alarms. A course paper on choosing the right measure in healthcare, written with Cindy Liang and Daniel Yao."
     tools: ["Machine Learning", "Python", "Pandas", "SHAP", "Numpy", "Scikit-learn", "Matplotlib", "Seaborn"]
     link: "https://drive.google.com/file/d/1u9WuuAbHf_EGs4DJQW7UngceZUC6iKID/view?usp=sharing"
     link_text: "View in Google Drive"
     link_icon: "fab fa-google-drive"
 
-  - title: "Interactive Data Visualization"
+  - title: "Premier League and Illinois student explorer"
     kind: "Interactive app"
     image: "images/projects/premier-league.svg"
     track: sports  # CHECK: Premier League stats, plus UIUC student home data
-    description: "An interactive web application built with R Shiny, designed for exploration and visualization of two distinct datasets: Premier League sports statistics and University of Illinois Urbana-Champaign (UIUC) student home data."
+    description: "An R Shiny app with two tools. One compares Premier League teams by points or goal difference across five seasons. The other maps which states University of Illinois students came from, year by year from 1975 to 2017."
     tools: ["R", "Shiny", "ggplot2"]
     link: "https://github.com/pjordan2/stats-final-project"
     link_text: "View on GitHub"
     link_icon: "fab fa-github"
 
-  - title: "Personal Portfolio Website"
+  - title: "This website"
     kind: "Web development"
     image: "images/projects/portfolio-site.svg"
     track: general  # CHECK
-    description: "A responsive web application showcasing my skills, projects, and experiences. This portfolio highlights my current journey in data analysis."
+    description: "My corner of the internet, which I update as my work changes."
     tools: ["HTML", "CSS", "JavaScript"]
     link: "https://github.com/pjordan2/pjordan2.github.io"
     link_text: "View on GitHub"
     link_icon: "fab fa-github"
 
-  - title: "Olympic Data Analysis and Visualization"
+  - title: "Do the richest sports win the most medals?"
     kind: "Data visualization"
     image: "images/projects/olympics.svg"
     track: sports  # CHECK
     featured: true  # CHECK
-    description: "A comprehensive exploration covering Olympic athletes and their performances from the 1896 Athens Games to the 2016 Rio Olympics."
+    description: "I compared Olympic results from 1896 to 2016 with Forbes’ list of the highest-paid athletes. Basketball, boxing and soccer lead in earnings, but track and field and swimming win the most medals."
     tools: ["Python", "Vega-Altair", "Pandas"]
     link: "https://github.com/pjordan2/IS-445-Final-Project/blob/main/Porscha%20Henderson_IS%20445%20Final%20Project.ipynb"
     link_text: "View on GitHub"
@@ -78,17 +78,17 @@ projects:
 # ---------------- EXPERIENCE (newest first) ----------------
 # When a role ends, change "Present" to the month it ended.
 # description is optional. Roles at the same organization share one card.
-# Current roles with a type (such as "Part-time") also show under
-# "Working" on the home page's Currently card.
+# Give a current role a "currently" line to show it under "Working" on the
+# home page's Currently card. The line disappears once the role ends.
 
 experience:
-  - role: "Fan Services Representative"  # CHECK: is this also the title at Oak View Group?
-    organization: "Oak View Group (Northwestern Basketball & Football)"  # CHECK wording
+  - role: "Fan Services Representative"
+    organization: "Oak View Group"
     start: "November 2026"
     end: "Present"
     type: "Part-time"
     track: sports  # CHECK
-    # description: needed from Porscha
+    description: "My Northwestern fan services work, for basketball and football games."
 
   - role: "Fan Services Representative"
     organization: "Northwestern Athletics"
@@ -96,7 +96,8 @@ experience:
     end: "Present"
     type: "Part-time"
     track: sports  # CHECK
-    # description: needed from Porscha
+    currently: "Fan services at Northwestern Athletics"
+    description: "I help guide fans through a great game day, providing information about stadium operations and seat changes and improving the overall fan experience."
 
   - role: "Data Analyst"
     organization: "Pope Coaching & Consulting"
@@ -104,7 +105,8 @@ experience:
     end: "Present"
     type: "Part-time"
     track: general  # CHECK
-    description: "Supporting nonprofit workflows, client onboarding, database organization, and fundraising and donor reporting."
+    currently: "Data Analyst at Pope Coaching & Consulting"
+    description: "I clean client fundraising data and work on fundraising and donor reporting."
 
   - role: "Chief Administrative Officer"  # title only, by choice
     organization: "Delta Phi Omega Sorority, Inc."
@@ -117,21 +119,21 @@ experience:
     start: "August 2026"
     end: "November 2026"
     track: general  # CHECK
-    description: "Oversaw all of the organization's courses and its Canvas site."
+    description: "I oversaw all of our compliance courses and the Canvas site they ran in. I also took over the Google Scripts connected to Canvas, kept them running, and fixed errors as they came up."
 
   - role: "Healthcare/Public Health Intern"
     organization: "National Association of Health Services Executives/Health Career Connection"
     start: "June 2026"
     end: "August 2026"
     track: healthcare  # CHECK
-    description: "Supporting healthcare and public health initiatives through analytics, professional development, and mission-aligned work focused on advancing diversity and leadership in health services."
+    description: "I supported healthcare and public health initiatives through analytics, with a focus on diversity and leadership in health services."
 
   - role: "Communications Intern"
     organization: "Delta Phi Omega Sorority, Inc."
     start: "April 2025"
     end: "May 2026"
     track: general  # CHECK
-    description: "Maintained National organization website, supported communications and chapters in bettering individual sites, and organized digital materials."
+    description: "I maintained the national website, helped chapters improve their own sites, and organized digital materials."
 
 
 # ---------------- CURRENTLY ----------------
@@ -141,9 +143,9 @@ experience:
 
 currently:
   - label: "Studying"
-    text: "Master's in Biostatistics, University of Illinois Chicago"
+    text: "M.S. Biostatistics, University of Illinois Chicago"
   - label: "Learning"
-    text: "SAS, and re-learning R"
+    text: "SAS, and getting my R back in shape"
 
 
 # ---------------- MENU (shown on every page) ----------------

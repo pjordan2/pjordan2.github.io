@@ -5,22 +5,22 @@ layout: default
     <img src="images/headshot.jpeg" width="1000" height="1282" alt="Porscha Henderson smiling, in front of an ornate arched ceiling">
     <div class="hero-text">
       <h1>Hi, I’m Porscha Henderson.</h1>
-      <p class="lead">I’m a data analyst working in sports and healthcare, and a first-year Master’s student in Biostatistics at the University of Illinois Chicago, with a concentration in Health Data Science.</p>
+      <p class="lead">I’m a data analyst and a first-year Master’s student in Biostatistics at the University of Illinois Chicago, concentrating in Health Data Science. I started out in computer science, wanted to bring data into sports, and later found healthcare, where I want data to help underserved communities get the care they need.</p>
       <p class="actions"><a class="btn" href="Projects.html">See my projects</a><a class="btn quiet" href="https://drive.google.com/file/d/1yw2LJcDky9Kfo_nVKvuJX_mbpE12vvRr/view?usp=sharing">View résumé</a></p>
       <p class="links"><a href="https://www.linkedin.com/in/porschahend/">LinkedIn</a><a href="https://github.com/pjordan2">GitHub</a><a href="https://x.com/ProjectPorscha">X</a></p>
     </div>
   </section>
 
   <section class="paths">
-    <h2>My two focus areas</h2>
+    <h2>Sports came first. Healthcare came later.</h2>
     <div class="grid two">
       <a class="card path sports-path" href="Projects.html#sports-projects">
         <svg viewBox="0 0 400 300" preserveAspectRatio="xMaxYMid meet" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3"><path d="M400 20H250a130 130 0 0 0 0 260h150M400 95h-90v110h90M310 95a55 55 0 0 0 0 110"/><path d="M30 262C90 60 210 20 352 142" stroke-dasharray="3 12" stroke-linecap="round" stroke-width="5"/><g transform="translate(122 98)"><circle r="31" fill="#fff" stroke="#1a1410"/><path stroke="#1a1410" d="M-31 0h62M0-31v62M-21-23q18 23 0 46M21-23q-18 23 0 46"/></g></svg>
-        <div class="body"><h3>Sports Data &amp; Technology</h3><p>I started as a fan. Now I use data to look at how decisions shape the game.</p><span>See sports projects</span></div>
+        <div class="body"><h3>Sports Data &amp; Technology</h3><p>I knew the game as a fan before I knew it as data. So far I’ve worked with 120 years of Olympic results and five Premier League seasons.</p><span>See sports projects</span></div>
       </a>
       <a class="card path health-path" href="Projects.html#healthcare-projects">
         <svg viewBox="0 0 400 300" preserveAspectRatio="xMaxYMid meet" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3"><path d="M270 262C120 168 128 58 204 50c36-4 58 20 66 44 8-24 30-48 66-44 76 8 84 118-66 212Z"/><path d="M0 160h168l22-46 34 92 32-132 30 112 18-26h96" stroke="#87ceeb" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></svg>
-        <div class="body"><h3>Healthcare Analytics</h3><p>I want data to help close health disparities and improve chronic disease care.</p><span>See healthcare projects</span></div>
+        <div class="body"><h3>Healthcare Analytics</h3><p>I didn’t know health technology existed until my junior year. It led me to a Master’s in Biostatistics, and my first project here looks at stroke risk.</p><span>See healthcare projects</span></div>
       </a>
     </div>
   </section>
@@ -39,8 +39,8 @@ layout: default
         {%- endfor %}
         <dt>Working</dt>
         {%- for job in site.data.portfolio.experience %}
-        {%- if job.end == "Present" and job.type %}
-        <dd>{{ job.role | escape }}, {{ job.organization | escape }}</dd>
+        {%- if job.end == "Present" and job.currently %}
+        <dd>{{ job.currently | escape }}</dd>
         {%- endif %}
         {%- endfor %}
       </dl>
@@ -81,7 +81,7 @@ layout: default
     <h2>What I work with</h2>
     <dl>
       <div><dt>Languages</dt><dd>Python, SQL, R, JavaScript, HTML, CSS</dd></div>
-      <div><dt>Libraries</dt><dd>Pandas, NumPy, Scikit-learn, React</dd></div>
-      <div><dt>Tools</dt><dd>Git, GitHub, Excel, WordPress</dd></div>
+      <div><dt>Libraries</dt><dd>Pandas, NumPy, Scikit-learn, SHAP, Altair, ggplot2, Shiny, React</dd></div>
+      <div><dt>Tools</dt><dd>Tableau, Power BI, Excel, Git, GitHub, WordPress</dd></div>
     </dl>
   </section>
