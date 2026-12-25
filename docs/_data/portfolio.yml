@@ -38,7 +38,7 @@ projects:
     image_alt: "Random forest was 95% accurate and caught 0% of strokes. Logistic regression was 75% accurate and caught 80%."
     track: healthcare  # CHECK
     featured: true  # CHECK
-    description: "One of our models was 95% accurate and still missed every stroke. The other was less accurate but caught 80% of them, with many false alarms. A course paper on choosing the right measure in healthcare, written with Cindy Liang and Daniel Yao."
+    description: "A group course paper comparing two machine learning models that predict stroke risk from health data. The more accurate model, at 95%, missed every stroke, while the other caught 80% of them but raised many false alarms."
     tools: ["Machine Learning", "Python", "Pandas", "SHAP", "Numpy", "Scikit-learn", "Matplotlib", "Seaborn"]
     link: "https://drive.google.com/file/d/1u9WuuAbHf_EGs4DJQW7UngceZUC6iKID/view?usp=sharing"
     link_text: "View in Google Drive"
