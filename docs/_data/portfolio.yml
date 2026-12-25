@@ -140,7 +140,6 @@ projects:
   # (see the top of this file).
   - title: "Winter Arc — Personal Productivity & Accountability App"
     kind: "Full-Stack Application"
-    dates: "November 2026 – Present"
     status: "In Development"
     image: "images/projects/winter-arc.svg"
     track: software
