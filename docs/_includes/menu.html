@@ -1,0 +1,8 @@
+<header>
+        <a class="name" href="index.html">Porscha Henderson</a>
+        <nav aria-label="Main">
+            {%- for item in site.data.portfolio.menu %}
+            <a href="{{ item.url }}"{% if item.url == page.name %} aria-current="page"{% endif %}>{{ item.label }}</a>
+            {%- endfor %}
+        </nav>
+    </header>

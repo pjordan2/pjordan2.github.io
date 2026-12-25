@@ -1,75 +1,23 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Porscha Henderson - Portfolio</title>
-    <link rel="stylesheet" href="assets/css/Style.css" />
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/pngs/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/pngs/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/pngs/favicon-16x16.png">
-    <link rel="manifest" href="site.webmanifest">
-    <script src="assets/js/Script.js"></script>
-</head>
-
-<body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="logo">Porscha Henderson</div>
-            <ul class="nav-links">
-                <li><a href="index.html" onclick="showSection('home')">Home</a></li>
-                <li><a href="Projects.html" onclick="showSection('projects')">Projects</a></li>
-                <li><a href="About.html" onclick="showSection('about')">About Me</a></li>
-                <li><a href="Contact.html" onclick="showSection('contact')" class="active">Contact</a></li>
-            </ul>
-            <button class="mobile-menu" onclick="toggleMobileMenu()">
-                <i class="fas fa-bars"></i>
-            </button>
-        </div>
-    </nav>
-
-    <!-- Main Content -->
-    <main class="main-content">
-        <section id="contact" class="section active">
-            <div class="contact-content">
-                <h2 class="section-title">Get In Touch</h2>
-                <form class="contact-form" onsubmit="handleFormSubmit(event)">
-                    <div class="form-group">
-                        <label for="name">Name</label>
-                        <input type="text" id="name" name="name" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Email</label>
-                <input type="email" id="email" name="email" required>
-                </div>
-                <div class="form-group">
-                    <label for="subject">Subject</label>
-                    <input type="text" id="subject" name="subject" required>
-                </div>
-                <div class="form-group">
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" required></textarea>
-                </div>
-                <button type="submit" class="submit-btn">Send Message</button>
-            </form>
-            
-            <div class="contact-info">
-                <h3>Connect with me</h3>
-                <div class="social-links">
-                    <a href="mailto:porscha.h292@gmail.com" title="Email">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/porschahend/" target="_blank" title="LinkedIn">
-                        <i class="fab fa-linkedin-in"></i>
-                    </a>
-                    <a href="https://github.com/pjordan2" target="_blank" title="GitHub">
-                        <i class="fab fa-github"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-</body>
-</html>
+---
+layout: default
+title: Contact
+description: Get in touch with Porscha Henderson.
+---
+  <section class="top">
+    <h1>Get in touch</h1>
+  </section>
+  <section>
+    <form class="contact-form" onsubmit="handleFormSubmit(event)">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" autocomplete="name" required>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" autocomplete="email" required>
+      <label for="subject">Subject</label>
+      <input type="text" id="subject" name="subject" required>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="7" required></textarea>
+      <button type="submit" class="btn submit-btn">Send message</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+  <script src="assets/js/Script.js"></script>

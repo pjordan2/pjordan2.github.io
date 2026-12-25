@@ -31,6 +31,21 @@ Explore the following sections on my site:
 ✔️ **Projects:** Highlights of my favorite work and collaborations.\
 ✔️ **Contact:** Easy ways to get in touch—social links, email, and more.
 
+### 🔄 Updating the Site
+
+Projects, experience and the menu all live in one file: [`docs/_data/portfolio.yml`](docs/_data/portfolio.yml).
+
+**Add a project**
+
+1. Open [`docs/_data/portfolio.yml` in the GitHub editor](https://github.com/pjordan2/pjordan2.github.io/edit/main/docs/_data/portfolio.yml).
+2. Copy an existing project, paste it where you want it to appear in the list, and change the text.
+3. Set `track` to `sports`, `healthcare`, `both` or `general`.
+4. Click **Commit changes**. The site updates in a few minutes.
+
+**Add or end a role:** do the same under `experience`, newest first. When a role ends, change `Present` to the month it ended.
+
+If the site doesn't change, open the [Actions tab](https://github.com/pjordan2/pjordan2.github.io/actions). A red ✗ usually means a missing quote or uneven spacing. The old version of the site stays up until it's fixed.
+
 ### 🛠️ Tools & Tech Used
 
 ⚡️ **HTML5 & CSS3** for structure and styling.\

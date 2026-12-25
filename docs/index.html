@@ -1,178 +1,87 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Porscha Henderson - Portfolio</title>
-    <link rel="stylesheet" href="assets/css/Style.css" />
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/pngs/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/pngs/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/pngs/favicon-16x16.png">
-    <link rel="manifest" href="site.webmanifest">
-    <script src="assets/js/Script.js"></script>
-</head>
-<body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="logo">Porscha Henderson</div>
-            <ul class="nav-links">
-                <li><a href="#" onclick="showSection('home')" class="active">Home</a></li>
-                <li><a href="Projects.html" onclick="showSection('projects')">Projects</a></li>
-                <li><a href="About.html" onclick="showSection('about')">About Me</a></li>
-                <li><a href="Contact.html" onclick="showSection('contact')">Contact</a></li>
-            </ul>
-            <button class="mobile-menu" onclick="toggleMobileMenu()">
-                <i class="fas fa-bars"></i>
-            </button>
+---
+layout: default
+---
+  <section class="hero">
+    <img src="images/headshot.jpeg" width="1000" height="1282" alt="Porscha Henderson smiling, in front of an ornate arched ceiling">
+    <div class="hero-text">
+      <h1>Hi, I’m Porscha Henderson.</h1>
+      <p class="lead">I’m a data analyst and a first-year Master’s student in Biostatistics at the University of Illinois Chicago, concentrating in Health Data Science. I started out in computer science, wanted to bring data into sports, and later found healthcare, where I want data to help underserved communities get the care they need.</p>
+      <p class="actions"><a class="btn" href="Projects.html">See my projects</a><a class="btn quiet" href="https://drive.google.com/file/d/10qO9PcWriFaEYWtNUo-B5KpZifHU_Cs6/view?usp=sharing">View résumé</a></p>
+      <p class="links"><a href="https://www.linkedin.com/in/porschahend/">LinkedIn</a><a href="https://github.com/pjordan2">GitHub</a><a href="https://x.com/ProjectPorscha">X</a></p>
+    </div>
+  </section>
+
+  <section class="paths">
+    <h2>Sports came first. Healthcare came later.</h2>
+    <div class="grid two">
+      <a class="card path sports-path" href="Projects.html#sports-projects">
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMaxYMid meet" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3"><path d="M400 20H250a130 130 0 0 0 0 260h150M400 95h-90v110h90M310 95a55 55 0 0 0 0 110"/><path d="M30 262C90 60 210 20 352 142" stroke-dasharray="3 12" stroke-linecap="round" stroke-width="5"/><g transform="translate(122 98)"><circle r="31" fill="#fff" stroke="#1a1410"/><path stroke="#1a1410" d="M-31 0h62M0-31v62M-21-23q18 23 0 46M21-23q-18 23 0 46"/></g></svg>
+        <div class="body"><h3>Sports Data &amp; Technology</h3><p>I knew the game as a fan before I knew it as data. So far I’ve worked with 120 years of Olympic results and five Premier League seasons.</p><span>See sports projects</span></div>
+      </a>
+      <a class="card path health-path" href="Projects.html#healthcare-projects">
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMaxYMid meet" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3"><path d="M270 262C120 168 128 58 204 50c36-4 58 20 66 44 8-24 30-48 66-44 76 8 84 118-66 212Z"/><path d="M0 160h168l22-46 34 92 32-132 30 112 18-26h96" stroke="#87ceeb" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></svg>
+        <div class="body"><h3>Healthcare Analytics</h3><p>I didn’t know health technology existed until my junior year. It led me to a Master’s in Biostatistics, and my first project here looks at stroke risk.</p><span>See healthcare projects</span></div>
+      </a>
+    </div>
+  </section>
+
+  {%- assign projects = site.data.portfolio.projects | where: "featured", true %}
+  {%- assign sports = projects | where: "track", "sports" %}
+  {%- assign healthcare = projects | where: "track", "healthcare" %}
+  {%- assign featured = sports | concat: healthcare %}
+  <section class="now">
+    <article class="card currently">
+      <h2>Currently</h2>
+      <dl>
+        {%- for item in site.data.portfolio.currently %}
+        <dt>{{ item.label | escape }}</dt>
+        <dd>{% if item.link %}<a href="{{ item.link | escape }}">{{ item.text | escape }}</a>{% else %}{{ item.text | escape }}{% endif %}</dd>
+        {%- endfor %}
+        <dt>Working</dt>
+        {%- for job in site.data.portfolio.experience %}
+        {%- if job.end == "Present" and job.currently %}
+        <dd>{{ job.currently | escape }}</dd>
+        {%- endif %}
+        {%- endfor %}
+      </dl>
+      <a class="more" href="About.html">More about me</a>
+    </article>
+    <div class="featured">
+      <h2>Featured projects</h2>
+      <div class="grid two">
+        {%- for item in featured %}
+        {% include project-card.html project=item %}
+        {%- endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="jobs">
+      {%- assign groups = site.data.portfolio.experience | group_by: "organization" %}
+      {%- for group in groups %}
+      <article class="card">
+        <p class="org">{{ group.name | escape }}</p>
+        {%- for job in group.items %}
+        <div class="role">
+          <h3>{{ job.role | escape }}</h3>
+          <p class="date">{% if job.start %}{{ job.start }} – {% endif %}{{ job.end }}{% if job.type %}, {{ job.type | downcase }}{% endif %}</p>
+          {%- if job.description %}
+          <p>{{ job.description | escape }}</p>
+          {%- endif %}
         </div>
-    </nav>
+        {%- endfor %}
+      </article>
+      {%- endfor %}
+    </div>
+  </section>
 
-    <!-- Main Content -->
-    <main class="main-content">
-        <section id="home" class="section active">
-            <div class="hero">
-                <div class="profile-img">
-                    <img src="images/headshot.jpeg" 
-                    alt="Porscha Henderson smiling warmly while facing the camera in a bright indoor setting with a neutral background, expressing a friendly and approachable mood" />
-                </div>
-                <h1>Porscha Henderson</h1>
-                <p>Data Analyst passionate about bringing insights to sports and healthcare. Currently pursuing Master's in Biostatistics with a Health Data Science Concentration.
-                    B.S. in Information Sciences with minors in Data Science, Interdisciplinary Health Technology, & Recreation, Sport, and Tourism.
-                </p>
-                
-                <div class="social-links">
-                    <a href="https://www.linkedin.com/in/porschahend/" target="_blank" title="LinkedIn">
-                        <i class="fab fa-linkedin-in"></i>
-                    </a>
-                    <a href="https://github.com/pjordan2" target="_blank" title="GitHub">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="https://x.com/ProjectPorscha" target="_blank" title="Twitter">
-                        <i class="fab fa-twitter"></i>
-                    </a>
-                    <a href="mailto:porscha.h292@gmail.com" title="Email">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-                    <a href="https://drive.google.com/file/d/1yw2LJcDky9Kfo_nVKvuJX_mbpE12vvRr/view?usp=sharing" target="_blank" onclick="downloadResume()" title="Download Resume">
-                        <i class="fas fa-download"></i>
-                    </a>
-                </div>
-            </div>
-
-
-            <div class="experience-section">
-                <h2>Professional Experience</h2>
-                <div class="timeline">
-                    <div class="timeline-item left">
-                        <div class="content">
-                            <h3>Healthcare/Public Health Intern</h3>
-                            <div class="company">National Association of Health Services Executives/Health Career Connection</div>
-                            <div class="timeline-date">June 2026 - Present</div>
-                            <div class="description">Supporting healthcare and public health initiatives through analytics, professional development, and mission-aligned work focused on advancing 
-                                diversity and leadership in health services.</div>
-                        </div>
-                    </div>
-
-                    <div class="timeline-item right">
-                        <div class="content">
-                            <h3>Data Analyst</h3>
-                            <div class="company">Pope Coaching & Consulting</div>
-                            <div class="timeline-date">June 2026 - Present</div>
-                            <div class="description">Supporting nonprofit workflows, client onboarding, database organization, and fundraising and donor reporting.</div>
-                        </div>
-                    </div>
-
-                    <div class="timeline-item left">
-                        <div class="content">
-                            <h3>Communications Intern</h3>
-                            <div class="company">Delta Phi Omega Sorority, Inc.</div>
-                            <div class="timeline-date">April 2025 - Present</div>
-                            <div class="description">Maintained National organization website, supported communications and chapters in bettering individual sites, and organized digital materials.</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="skills-section">
-                <h2>Technical Skills</h2>
-                
-                <div class="skills-category">
-                    <h3>Programming Languages</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fab fa-python"></i>
-                            <span>Python</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-database"></i>
-                            <span>SQL</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-r-project"></i>
-                            <span>R</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-js"></i>
-                            <span>JavaScript</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-html5"></i>
-                            <span>HTML</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-css3-alt"></i>
-                            <span>CSS</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skills-category">
-                    <h3>Frameworks & Libraries</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fab fa-react"></i>
-                            <span>React</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-chart-line"></i>
-                            <span>NumPy</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-table"></i>
-                            <span>Pandas</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-brain"></i>
-                            <span>Scikit-Learn</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skills-category">
-                    <h3>Tools & Technologies</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <i class="fab fa-git-alt"></i>
-                            <span>Git</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-github"></i>
-                            <span>GitHub</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fa-solid fa-file-excel"></i>
-                            <span>Excel</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fa-brands fa-wordpress"></i>
-                            <span>WordPress</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-</body>
-</html>
+  <section class="skills">
+    <h2>What I work with</h2>
+    <dl>
+      <div><dt>Languages</dt><dd>Python, SQL, R, JavaScript, HTML, CSS</dd></div>
+      <div><dt>Libraries</dt><dd>Pandas, NumPy, Scikit-learn, SHAP, Altair, ggplot2, Shiny, React</dd></div>
+      <div><dt>Tools</dt><dd>Tableau, Power BI, Excel, Git, GitHub, WordPress</dd></div>
+    </dl>
+  </section>
