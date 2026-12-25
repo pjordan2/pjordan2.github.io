@@ -34,7 +34,8 @@
 projects:
   - title: "Predicting stroke risk"
     kind: "Machine learning"
-    image: "images/projects/stroke-risk.svg"
+    image: "images/projects/stroke-risk-chart.svg"
+    image_alt: "Random forest was 95% accurate and caught 0% of strokes. Logistic regression was 75% accurate and caught 80%."
     track: healthcare  # CHECK
     featured: true  # CHECK
     description: "One of our models was 95% accurate and still missed every stroke. The other was less accurate but caught 80% of them, with many false alarms. A course paper on choosing the right measure in healthcare, written with Cindy Liang and Daniel Yao."
@@ -45,7 +46,8 @@ projects:
 
   - title: "Premier League and Illinois student explorer"
     kind: "Interactive app"
-    image: "images/projects/premier-league.svg"
+    image: "images/projects/premier-league-chart.svg"
+    image_alt: "Bar chart of Manchester City and Liverpool points in five Premier League seasons, from 2017-18 to 2021-22."
     track: sports  # CHECK: Premier League stats, plus UIUC student home data
     description: "An R Shiny app with two tools. One compares Premier League teams by points or goal difference across five seasons. The other maps which states University of Illinois students came from, year by year from 1975 to 2017."
     tools: ["R", "Shiny", "ggplot2"]
@@ -65,7 +67,8 @@ projects:
 
   - title: "Do the richest sports win the most medals?"
     kind: "Data visualization"
-    image: "images/projects/olympics.svg"
+    image: "images/projects/olympics-chart.svg"
+    image_alt: "Basketball, boxing and soccer lead athlete earnings, while track and field and swimming lead Olympic medals."
     track: sports  # CHECK
     featured: true  # CHECK
     description: "I compared Olympic results from 1896 to 2016 with Forbes’ list of the highest-paid athletes. Basketball, boxing and soccer lead in earnings, but track and field and swimming win the most medals."
