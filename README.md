@@ -4,7 +4,7 @@
 
 [![Maintenance](https://img.shields.io/badge/maintained-yes-green.svg)](https://github.com/pjordan2/pjordan2.github.io/commits/master)
 [![Website shields.io](https://img.shields.io/badge/website-up-yellow)](http://pjordan2.github.io/)
-[![Ask Me Anything !](https://img.shields.io/badge/ask%20me-linkedin-1abc9c.svg)](https://www.linkedin.com/in/porschahend/)
+[![Ask Me Anything !](https://img.shields.io/badge/ask%20me-linkedin-1abc9c.svg)](https://www.linkedin.com/in/porschahenderson/)
 
 <p align="center"> 
   <kbd>
@@ -56,4 +56,4 @@ If the site doesn't change, open the [Actions tab](https://github.com/pjordan2/p
 
 ---
 
-**Thanks for visiting! If you like what you see, let’s [connect!](https://www.linkedin.com/in/porschahend/)** 😄
+**Thanks for visiting! If you like what you see, let’s [connect!](https://www.linkedin.com/in/porschahenderson/)** 😄
