@@ -773,3 +773,23 @@ footer {
 .journey-top .photo {
   aspect-ratio: 1;
 }
+.journey .card.split {
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+}
+.card.split > div {
+  padding: 26px 28px;
+  align-content: start;
+}
+@media (max-width: 760px) {
+  .journey .card.split {
+    grid-template-columns: 1fr;
+  }
+  .card.split > div {
+    padding: 20px;
+  }
+}
