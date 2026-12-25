@@ -125,6 +125,9 @@ projects:
     track: software
     description: "An Android app that helps students find out how they study best. It suggests a method each day based on how they like to learn, times the session and asks for a rating. Once they’ve tried all 32 methods, it recommends their favorites and top rated."
     tools: ["Kotlin", "Jetpack Compose", "Room", "Material 3"]
+    link: "https://github.com/cs124-illinois-students/Project-Spring2026-pjordan2-110068259"
+    link_text: "View on GitHub"
+    link_icon: "fab fa-github"
 
   - title: "SoClose, a movie memory app"
     kind: "AI web app"
