@@ -770,3 +770,6 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+.journey-top .photo {
+  aspect-ratio: 1;
+}

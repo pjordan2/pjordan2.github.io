@@ -2,11 +2,11 @@
 layout: default
 title: About
 description: How Porscha Henderson came to work with technology, sports and healthcare data.
-# To add a photo, put it in docs/images and remove the "# " from its two lines.
-# graduation_photo: "images/graduation.jpg"
-# graduation_photo_alt: "What the photo shows"
-# game_photo: "images/game.jpg"
-# game_photo_alt: "What the photo shows"
+# Photos live in docs/images. To hide one, delete its two lines.
+graduation_photo: "images/graduation.jpg"
+graduation_photo_alt: "Holding a University of Illinois diploma cover, wearing orange and navy cords, an Illinois stole and a red Delta Phi Omega Class of 2026 stole"
+game_photo: "images/game.jpg"
+game_photo_alt: "Players warm up on the United Center court before Alabama plays Illinois, with fans in orange filling the front rows"
 ---
 <section class="top{% if page.graduation_photo %} journey-top{% endif %}"><div><h1>How I got here</h1><p class="lead">It started with technology. Sports joined in my freshman year, and healthcare came later.</p>
     <p class="key"><span class="t">Technology</span><span class="s">Sports</span><span class="h">Healthcare</span></p></div>
@@ -25,20 +25,21 @@ description: How Porscha Henderson came to work with technology, sports and heal
         <div class="rail" aria-hidden="true"><svg viewBox="0 0 120 100" preserveAspectRatio="none"><path d="M60 0V100" stroke="var(--tech)"/><path d="M20 0V100" stroke="var(--orange)"/></svg><i style="left:50.0%;background:var(--tech)"></i><i style="left:16.7%;background:var(--orange)"></i></div>
         <article class="card "><h2>I found Information Sciences</h2><p>Exploring led me to Information Sciences as my major at the University of Illinois Urbana-Champaign, with Recreation, Sport, and Tourism as my minor.</p></article></li>
       <li>
-        <p class="when">Along the way</p>
-        <div class="rail" aria-hidden="true"><svg viewBox="0 0 120 100" preserveAspectRatio="none"><path d="M60 84C60 97 100 86 100 100" stroke="var(--dot)"/><path d="M60 0V100" stroke="var(--tech)"/><path d="M20 0V100" stroke="var(--orange)"/></svg><i style="left:16.7%;background:var(--orange)"></i></div>
-        <article class="card{% if page.game_photo %} with-photo{% endif %}"><div><h2>I saw sports from the student section</h2><p>With the Illini Pride Student Athletic Board, I learned the event coordination and fan engagement side of sports.</p><ul class="fanlist"><li>
-        <svg viewBox="0 0 80 80" aria-hidden="true" stroke="#1a1410" stroke-width="3"><circle cx="40" cy="40" r="35" fill="#ff6b1a"/><path fill="none" d="M5 40h70M40 5v70M16 15q22 25 0 50M64 15q-22 25 0 50"/></svg>Orange Krush</li><li>
-        <svg viewBox="0 0 80 80" aria-hidden="true" stroke="#1a1410" stroke-width="3"><path fill="#9a4a22" d="M6 40Q40-4 74 40 40 84 6 40Z"/><path stroke="#fff" stroke-linecap="round" d="M26 40h28M32 34v12M40 34v12M48 34v12"/></svg>Block I</li><li>
-        <svg viewBox="0 0 80 80" aria-hidden="true" stroke="#1a1410" stroke-width="3"><circle cx="40" cy="40" r="35" fill="#fff"/><path fill="none" d="M40 40Q36 18 48 6M40 40q18 14 34 4M40 40Q22 48 20 68M29 7Q18 26 22 55M73 30Q54 32 41 23M33 74q22-6 27-26"/></svg>Spike Squad</li></ul></div>{%- if page.game_photo %}<img class="photo" src="{{ page.game_photo }}" alt="{{ page.game_photo_alt | escape }}">{% endif -%}</article></li>
-      <li>
         <p class="when">Junior year</p>
+        <div class="rail" aria-hidden="true"><svg viewBox="0 0 120 100" preserveAspectRatio="none"><path d="M60 84C60 97 100 86 100 100" stroke="var(--dot)"/><path d="M60 0V100" stroke="var(--tech)"/><path d="M20 0V100" stroke="var(--orange)"/></svg><i style="left:16.7%;background:var(--orange)"></i></div>
+        <article class="card"><h2>I joined Orange Krush</h2><p>My time with the Illini Pride Student Athletic Board started here.</p><ul class="fanlist"><li><svg viewBox="0 0 80 80" aria-hidden="true" stroke="#1a1410" stroke-width="3"><circle cx="40" cy="40" r="35" fill="#ff6b1a"/><path fill="none" d="M5 40h70M40 5v70M16 15q22 25 0 50M64 15q-22 25 0 50"/></svg>Orange Krush</li></ul></article></li>
+      <li>
+        <p class="when">Also junior year</p>
         <div class="rail" aria-hidden="true"><svg viewBox="0 0 120 100" preserveAspectRatio="none"><path d="M100 0V100" stroke="var(--dot)"/><path d="M60 0V100" stroke="var(--tech)"/><path d="M20 0V100" stroke="var(--orange)"/></svg><i style="left:83.3%;background:var(--dot)"></i></div>
         <article class="card health"><h2>I discovered health technology</h2><p>Until then, I didn’t know the field even existed.</p></article></li>
       <li>
-        <p class="when">Summer before senior year</p>
+        <p class="when">Before senior year</p>
         <div class="rail" aria-hidden="true"><svg viewBox="0 0 120 100" preserveAspectRatio="none"><path d="M60 0V100" stroke="var(--tech)"/><path d="M20 0V100" stroke="var(--orange)"/><path d="M100 0V100" stroke="var(--dot)"/></svg><i style="left:83.3%;background:var(--dot)"></i></div>
         <article class="card "><h2>Healthcare became a career option</h2><p>I added a minor in Interdisciplinary Health Technology and decided to pursue healthcare as another career path.</p></article></li>
+      <li>
+        <p class="when">Senior year</p>
+        <div class="rail" aria-hidden="true"><svg viewBox="0 0 120 100" preserveAspectRatio="none"><path d="M60 0V100" stroke="var(--tech)"/><path d="M20 0V100" stroke="var(--orange)"/><path d="M100 0V100" stroke="var(--dot)"/></svg><i style="left:16.7%;background:var(--orange)"></i></div>
+        <article class="card {% if page.game_photo %}with-photo{% endif %}"><div><h2>I was in all three student sections</h2><p>I added Block I and Spike Squad to Orange Krush, and learned the event coordination and fan engagement side of sports.</p><ul class="fanlist"><li><svg viewBox="0 0 80 80" aria-hidden="true" stroke="#1a1410" stroke-width="3"><circle cx="40" cy="40" r="35" fill="#ff6b1a"/><path fill="none" d="M5 40h70M40 5v70M16 15q22 25 0 50M64 15q-22 25 0 50"/></svg>Orange Krush</li><li><svg viewBox="0 0 80 80" aria-hidden="true" stroke="#1a1410" stroke-width="3"><path fill="#9a4a22" d="M6 40Q40-4 74 40 40 84 6 40Z"/><path stroke="#fff" stroke-linecap="round" d="M26 40h28M32 34v12M40 34v12M48 34v12"/></svg>Block I</li><li><svg viewBox="0 0 80 80" aria-hidden="true" stroke="#1a1410" stroke-width="3"><circle cx="40" cy="40" r="35" fill="#fff"/><path fill="none" d="M40 40Q36 18 48 6M40 40q18 14 34 4M40 40Q22 48 20 68M29 7Q18 26 22 55M73 30Q54 32 41 23M33 74q22-6 27-26"/></svg>Spike Squad</li></ul></div>{%- if page.game_photo %}<img class="photo" src="{{ page.game_photo }}" alt="{{ page.game_photo_alt | escape }}">{% endif -%}</article></li>
       <li>
         <p class="when">What came next</p>
         <div class="rail" aria-hidden="true"><svg viewBox="0 0 120 100" preserveAspectRatio="none"><path d="M60 0V100" stroke="var(--tech)"/><path d="M20 0V100" stroke="var(--orange)"/><path d="M100 0V100" stroke="var(--dot)"/></svg><i style="left:83.3%;background:var(--dot)"></i></div>
@@ -49,11 +50,11 @@ description: How Porscha Henderson came to work with technology, sports and heal
         <article class="card now-card"><h2>All three, side by side</h2><dl><div><dt>Healthcare</dt><dd>First-year Master’s student in Biostatistics at the University of Illinois Chicago, concentrating in Health Data Science</dd></div><div><dt>Sports</dt><dd>Fan Services Representative with Northwestern Athletics and Oak View Group</dd></div><div><dt>Technology</dt><dd>Learning SAS and re-learning&nbsp;R</dd></div></dl></article></li>
     </ol></section>
     <section class="outside"><h2>What do you do outside of class?</h2><div class="fun-grid">
-      <article class="card fun"><svg viewBox="0 0 160 110" aria-hidden="true" stroke="#1a1410" stroke-width="3" stroke-linejoin="round"><path fill="#ff6b1a" d="M22 66h72v34H22z"/><path fill="#ff6b1a" d="M30 56h14v10H30zM51 56h14v10H51zM72 56h14v10H72z"/><path fill="#fff" d="M94 66h48v34H94z"/><path fill="#fff" d="M101 56h13v10h-13zM122 56h13v10h-13z"/><path fill="#3f9fcb" d="M50 22h72v34H50z"/><path fill="#3f9fcb" d="M58 12h14v10H58zM79 12h14v10H79zM100 12h14v10h-14z"/></svg><h3>Build with Legos</h3></article>
-      <article class="card fun"><svg viewBox="0 0 160 110" aria-hidden="true" stroke="#1a1410" stroke-width="3" stroke-linejoin="round"><path fill="#13294b" d="M12 24h136v74H12z"/><path fill="#fff" d="M80 28C62 14 38 14 20 20v68c18-6 42-6 60 8 18-14 42-14 60-8V20c-18-6-42-6-60 8Z"/><path fill="none" stroke-linecap="round" d="M80 28v68M32 36c12-3 24-2 36 4M32 52c12-3 24-2 36 4M32 68c12-3 24-2 36 4M128 36c-12-3-24-2-36 4M128 52c-12-3-24-2-36 4"/><path fill="#ff6b1a" d="M110 17h14v40l-7-7-7 7z"/></svg><h3>Read</h3></article>
-      <article class="card fun"><svg viewBox="0 0 160 110" aria-hidden="true" stroke="#1a1410" stroke-width="3" stroke-linejoin="round"><path fill="#fff" d="M50 48h60v14H50z"/><path fill="#ff6b1a" d="M36 22h16v66H36zM108 22h16v66h-16z"/><path fill="#3f9fcb" d="M22 34h14v42H22zM124 34h14v42h-14z"/><path fill="#fff" d="M12 48h10v14H12zM138 48h10v14h-10z"/></svg><h3>Exercise</h3></article>
+      <article class="card fun"><svg viewBox="0 0 160 110" aria-hidden="true" stroke="#1a1410" stroke-width="3" stroke-linejoin="round"><path fill="#ff6b1a" d="M40 26h12v26H40zM62 26h12v26H62zM84 26h12v26H84zM106 26h12v26h-12z"/><path fill="#1a1410" d="M40 18h12v8H40zM62 18h12v8H62zM84 18h12v8H84zM106 18h12v8h-12z"/><path fill="#fff" d="M28 52h102v16H28z"/><path fill="#13294b" d="M6 68h148l-14 32H22z"/><path fill="#13294b" d="M12 61h10v7H12zM138 61h10v7h-10z"/><path stroke="#87ceeb" stroke-dasharray="1 9" stroke-linecap="round" stroke-width="5" d="M34 60h92M34 82h92"/></svg><h3>Build with Legos</h3><p>Favorite set: the Titanic</p></article>
+      <article class="card fun"><svg viewBox="0 0 160 110" aria-hidden="true" stroke="#1a1410" stroke-width="3" stroke-linejoin="round"><path fill="#13294b" d="M12 24h136v74H12z"/><path fill="#fff" d="M80 28C62 14 38 14 20 20v68c18-6 42-6 60 8 18-14 42-14 60-8V20c-18-6-42-6-60 8Z"/><path fill="none" stroke-linecap="round" d="M80 28v68M32 36c12-3 24-2 36 4M32 52c12-3 24-2 36 4M32 68c12-3 24-2 36 4M128 36c-12-3-24-2-36 4M128 52c-12-3-24-2-36 4"/><path fill="#ff6b1a" d="M110 17h14v40l-7-7-7 7z"/></svg><h3>Read</h3><p>Favorite genre: romance</p></article>
+      <article class="card fun"><svg viewBox="0 0 160 110" aria-hidden="true" stroke="#1a1410" stroke-width="3" stroke-linejoin="round"><path fill="#ff6b1a" d="M16 84V42c0-5 5-7 9-4 10 7 22 4 30-5 4-5 8-5 12 0l22 24c8 8 18 8 32 11 16 3 24 8 24 16Z"/><path fill="#13294b" d="M16 60c14 2 22 10 24 24H16z"/><path fill="#fff" d="M12 84h134v8q0 8-8 8H20q-8 0-8-8z"/><path stroke="#fff" stroke-linecap="round" stroke-width="5" d="m62 50 10-7M72 60l10-7M83 69l9-8"/></svg><h3>Exercise</h3><p>Going on walks</p></article>
     </div></section>
     <section class="edu"><h2>Education</h2><div class="grid two">
       <article class="card"><p class="date">In progress, first year</p><h3>Master’s in Biostatistics</h3><p class="org">University of Illinois Chicago</p><p>Concentration in Health Data Science.</p></article>
-      <article class="card"><p class="date">Completed</p><h3>B.S. in Information Sciences</h3><p class="org">University of Illinois Urbana-Champaign</p><p>Minors in Data Science; Interdisciplinary Health Technology; and Recreation, Sport, and Tourism.</p></article>
+      <article class="card"><p class="date">Class of 2026</p><h3>B.S. in Information Sciences</h3><p class="org">University of Illinois Urbana-Champaign</p><p>Minors in Data Science; Interdisciplinary Health Technology; and Recreation, Sport, and Tourism.</p></article>
     </div></section>
