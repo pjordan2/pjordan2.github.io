@@ -39,7 +39,7 @@ Projects, experience and the menu all live in one file: [`docs/_data/portfolio.y
 
 1. Open [`docs/_data/portfolio.yml` in the GitHub editor](https://github.com/pjordan2/pjordan2.github.io/edit/main/docs/_data/portfolio.yml).
 2. Copy an existing project, paste it where you want it to appear in the list, and change the text.
-3. Set `track` to `sports`, `healthcare`, `both` or `general`.
+3. Set `track` to `sports`, `healthcare`, `software`, `both` or `general`.
 4. Click **Commit changes**. The site updates in a few minutes.
 
 **Add or end a role:** do the same under `experience`, newest first. When a role ends, change `Present` to the month it ended.
