@@ -8,18 +8,45 @@
             {%- case project.track -%}
             {%- when "sports" %}<b>Sports</b>
             {%- when "healthcare" %}<b>Healthcare</b>
+            {%- when "software" %}<b>Software</b>
             {%- when "both" %}<b>Sports and healthcare</b>
-            {%- endcase %} {{ project.kind | escape -}}
+            {%- endcase %} {{ project.kind | escape }}{% if project.dates %}, {{ project.dates | escape }}{% endif -%}
         </p>
+        {%- if project.status %}
+        <p class="status">{{ project.status | escape }}</p>
+        {%- endif %}
         <h3>{{ project.title | escape }}</h3>
         <p>{{ project.description | escape }}</p>
-        <ul aria-label="Tools">
+        {%- if project.features %}
+        <h4>Key features</h4>
+        <ul class="features">
+            {%- for feature in project.features %}
+            <li>{{ feature | escape }}</li>
+            {%- endfor %}
+        </ul>
+        {%- endif %}
+        {%- if project.progress %}
+        <p>{{ project.progress | escape }}</p>
+        {%- endif %}
+        {%- if project.screenshots %}
+        <div class="shots">
+            {%- for shot in project.screenshots %}
+            <a href="{{ shot.image | escape }}"><img src="{{ shot.image | escape }}" alt="{{ shot.alt | escape }}" loading="lazy"></a>
+            {%- endfor %}
+        </div>
+        {%- endif %}
+        <ul class="tools" aria-label="Tools">
             {%- for tool in project.tools %}
             <li>{{ tool | escape }}</li>
             {%- endfor %}
         </ul>
-        {%- if project.link %}
-        <a class="more" href="{{ project.link | escape }}">{{ project.link_text | default: "View project" | escape }}</a>
+        {%- if project.link or project.demo %}
+        <p class="more">
+            {%- if project.demo %}<a href="{{ project.demo | escape }}">See the demo</a>{% endif %}
+            {%- if project.link %}<a href="{{ project.link | escape }}">{{ project.link_text | default: "View project" | escape }}</a>{% endif -%}
+        </p>
+        {%- elsif project.coming_soon %}
+        <p class="more soon">{{ project.coming_soon | escape }}</p>
         {%- endif %}
     </div>
 </article>
