@@ -25,30 +25,27 @@ layout: default
     </div>
   </section>
 
-  {%- assign projects = site.data.portfolio.projects | where: "featured", true %}
-  {%- assign sports = projects | where: "track", "sports" %}
-  {%- assign healthcare = projects | where: "track", "healthcare" %}
-  {%- assign featured = sports | concat: healthcare %}
+  {%- assign featured = site.data.portfolio.projects | where_exp: "item", "item.featured" | sort: "featured" %}
   <section class="now">
     <article class="card currently">
       <h2>Currently</h2>
       <dl>
         {%- for item in site.data.portfolio.currently %}
-        <dt>{{ item.label | escape }}</dt>
-        <dd>{% if item.link %}<a href="{{ item.link | escape }}">{{ item.text | escape }}</a>{% else %}{{ item.text | escape }}{% endif %}</dd>
+        <div><dt>{{ item.label | escape }}</dt>
+        <dd>{% if item.link %}<a href="{{ item.link | escape }}">{{ item.text | escape }}</a>{% else %}{{ item.text | escape }}{% endif %}</dd></div>
         {%- endfor %}
-        <dt>Working</dt>
+        <div><dt>Working</dt>
         {%- for job in site.data.portfolio.experience %}
         {%- if job.end == "Present" and job.currently %}
         <dd>{{ job.currently | escape }}</dd>
         {%- endif %}
-        {%- endfor %}
+        {%- endfor %}</div>
       </dl>
       <a class="more" href="About.html">More about me</a>
     </article>
     <div class="featured">
       <h2>Featured projects</h2>
-      <div class="grid two">
+      <div class="grid three">
         {%- for item in featured %}
         {% include project-card.html project=item %}
         {%- endfor %}

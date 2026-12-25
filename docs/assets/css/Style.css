@@ -154,17 +154,12 @@ section > h2 {
 }
 .now {
   display: grid;
-  grid-template-columns: 1fr 2.1fr;
-  gap: 28px;
-  align-items: stretch;
+  gap: 40px;
 }
 .featured {
   display: flex;
   flex-direction: column;
   gap: 20px;
-}
-.featured .grid {
-  flex: 1;
 }
 .grid {
   display: grid;
@@ -172,6 +167,9 @@ section > h2 {
 }
 .two {
   grid-template-columns: 1fr 1fr;
+}
+.three {
+  grid-template-columns: repeat(3, 1fr);
 }
 .card {
   background: var(--card);
@@ -189,13 +187,11 @@ section > h2 {
 }
 .currently dl {
   display: grid;
-  gap: 4px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px 28px;
 }
 .currently dt {
   font-weight: 700;
-}
-.currently dd {
-  margin-bottom: 14px;
 }
 .more {
   margin-top: auto;
@@ -368,6 +364,19 @@ section > h2 {
 .group .grid:not(.two) .art img[src$="-chart.svg"] {
   padding: 6px;
 }
+@media (min-width: 641px) and (max-width: 960px) {
+  .three .project {
+    flex-direction: row;
+  }
+  .three .art {
+    width: 42%;
+    height: auto;
+  }
+  .three .art img {
+    object-position: center;
+    padding: 6px;
+  }
+}
 @media (min-width: 641px) {
   .group .two .project:last-child:nth-child(odd) {
     grid-column: 1 / -1;
@@ -481,11 +490,11 @@ footer {
   margin-top: 4px;
 }
 .currently dd + dd {
-  margin-top: -8px;
+  margin-top: 4px;
 }
 @media (max-width: 960px) {
-  .now,
-  .group {
+  .group,
+  .three {
     grid-template-columns: 1fr;
   }
   .hero {
@@ -517,6 +526,7 @@ footer {
     scroll-padding-top: 100px;
   }
   .two,
+  .currently dl,
   .skills dl {
     grid-template-columns: 1fr;
   }
