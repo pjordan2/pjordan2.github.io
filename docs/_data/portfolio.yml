@@ -27,7 +27,7 @@
 #   link_icon: "fab fa-github"        # Google Drive: "fab fa-google-drive"
 #
 # Optional:
-#   featured: true                    # also shows the project on the home page
+#   featured: 1                       # also shows it on the home page; the number is its place
 #   kind: "Interactive app"           # a short type label
 #   image: "images/my-chart.png"      # picture at the top of the card
 #   image_alt: "What the image shows"
@@ -48,28 +48,29 @@ projects:
     image: "images/projects/stroke-risk-chart.svg"
     image_alt: "Random forest was 95% accurate and caught 0% of strokes. Logistic regression was 75% accurate and caught 80%."
     track: healthcare  # CHECK
-    featured: true  # CHECK
     description: "A group course paper comparing two machine learning models that predict stroke risk from health data. The more accurate model, at 95%, missed every stroke, while the other caught 80% of them but raised many false alarms."
     tools: ["Machine Learning", "Python", "Pandas", "SHAP", "Numpy", "Scikit-learn", "Matplotlib", "Seaborn"]
     link: "https://drive.google.com/file/d/1u9WuuAbHf_EGs4DJQW7UngceZUC6iKID/view?usp=sharing"
     link_text: "View in Google Drive"
     link_icon: "fab fa-google-drive"
 
-  - title: "Can an algorithm be fair to every patient?"
+  - title: "Diabetes Readmission Risk Analysis"
     kind: "Algorithm audit"
     image: "images/projects/readmission-chart.svg"
     image_alt: "Early readmissions the model caught: Caucasian 58%, African American 58%, Hispanic 71%, Asian 92%, Other 56%. The last three are small groups."
     track: healthcare  # CHECK
+    featured: 3
     description: "I trained a model to predict which diabetes patients would be back in the hospital within 30 days, then audited it for bias. It caught 58% of early readmissions for both African American and Caucasian patients, but results were uneven across smaller groups."
     tools: ["Python", "Scikit-learn", "SHAP", "Pandas", "Seaborn"]
     link: "files/readmission-fairness-report.pdf"
     link_text: "Read the report (PDF)"
 
-  - title: "Sorting mental health posts with language models"
+  - title: "Mental Health Text Classification"
     kind: "Natural language processing"
     image: "images/projects/mental-health-chart.svg"
     image_alt: "Posts labeled correctly: MentalRoBERTa 85%, logistic regression 76%, DistilBERT 74%, always guessing Normal 25%."
     track: healthcare  # CHECK
+    featured: 1
     description: "I compared ways to sort social media posts into anxiety, depression, suicidal or normal. A model already trained on mental health text did best, at 85% accuracy, and adjusting its cutoff raised the share of suicidal posts it caught from 83% to 88%."
     tools: ["Python", "Hugging Face Transformers", "Scikit-learn", "MentalRoBERTa", "DistilBERT"]
     link: "files/mental-health-text-report.pdf"
@@ -101,18 +102,18 @@ projects:
     image: "images/projects/olympics-chart.svg"
     image_alt: "Basketball, boxing and soccer lead athlete earnings, while track and field and swimming lead Olympic medals."
     track: sports  # CHECK
-    featured: true  # CHECK
     description: "I compared Olympic results from 1896 to 2016 with Forbes’ list of the highest-paid athletes. Basketball, boxing and soccer lead in earnings, but track and field and swimming win the most medals."
     tools: ["Python", "Vega-Altair", "Pandas"]
     link: "https://github.com/pjordan2/IS-445-Final-Project/blob/main/Porscha%20Henderson_IS%20445%20Final%20Project.ipynb"
     link_text: "View on GitHub"
     link_icon: "fab fa-github"
 
-  - title: "Should they go for it on fourth down?"
+  - title: "NFL Fourth-Down Conversion Prediction"
     kind: "Machine learning"
     image: "images/projects/fourth-down-chart.svg"
     image_alt: "Fourth downs converted: runs 68%, passes 44%. By distance: 67% with 1 yard to go, 49% with 5 and 30% with 10."
     track: sports  # CHECK
+    featured: 2
     description: "I compared three models that estimate the chance of converting on fourth down. Runs worked 68% of the time and passes 44%, but the models’ estimates were off by 11 to 14 points on average, so I wouldn’t hand them to a coach yet."
     tools: ["Python", "Scikit-learn", "Pandas", "nflreadpy"]
     note: "What I learned: this was my first machine learning course, and in the report I read the Brier score backwards. Lower is better, so logistic regression scored best, not worst."
